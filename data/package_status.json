@@ -26,8 +26,8 @@
     "version": "1.1.2"
   },
   "pypi:peg-this": {
-    "daily": 4,
-    "weekly": 22,
+    "daily": 1,
+    "weekly": 23,
     "monthly": 96,
     "yearly": null,
     "total": 10000,
@@ -45,7 +45,7 @@
     "daily": 2,
     "weekly": 5,
     "monthly": 74,
-    "yearly": 411,
+    "yearly": 410,
     "total": null,
     "version": "1.5.2"
   }
