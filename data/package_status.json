@@ -1,18 +1,18 @@
 {
   "npm:kessler-cli": {
     "daily": 1,
-    "weekly": 4,
-    "monthly": 46,
-    "yearly": 756,
+    "weekly": 5,
+    "monthly": 40,
+    "yearly": 757,
     "total": null,
     "version": "0.2.3"
   },
   "vscode:hariharen.kessler-vscode": {
-    "daily": 0,
+    "daily": 1,
     "weekly": null,
     "monthly": null,
     "yearly": null,
-    "total": 9,
+    "total": 10,
     "total_downloads": 298,
     "version": "1.1.0"
   },
@@ -22,7 +22,7 @@
     "monthly": null,
     "yearly": null,
     "total": 592,
-    "total_downloads": 767,
+    "total_downloads": 768,
     "version": "1.1.2"
   },
   "pypi:peg-this": {
@@ -42,9 +42,9 @@
     "version": "0.5.0"
   },
   "npm:lamacli": {
-    "daily": 1,
+    "daily": 0,
     "weekly": 6,
-    "monthly": 75,
+    "monthly": 74,
     "yearly": 410,
     "total": null,
     "version": "1.5.2"
