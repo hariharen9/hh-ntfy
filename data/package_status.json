@@ -1,7 +1,7 @@
 {
   "npm:kessler-cli": {
-    "daily": 11,
-    "weekly": 15,
+    "daily": 0,
+    "weekly": 14,
     "monthly": 42,
     "yearly": 769,
     "total": null,
@@ -17,7 +17,7 @@
     "version": "1.1.0"
   },
   "vscode:Hariharen.localseek": {
-    "daily": 1,
+    "daily": 0,
     "weekly": null,
     "monthly": null,
     "yearly": null,
@@ -35,17 +35,17 @@
   },
   "pypi:enhance-this": {
     "daily": 0,
-    "weekly": 0,
-    "monthly": 0,
+    "weekly": 3,
+    "monthly": 37,
     "yearly": null,
     "total": 18000,
     "version": "0.5.0"
   },
   "npm:lamacli": {
-    "daily": 18,
+    "daily": 1,
     "weekly": 24,
-    "monthly": 88,
-    "yearly": 429,
+    "monthly": 84,
+    "yearly": 430,
     "total": null,
     "version": "1.5.2"
   }
