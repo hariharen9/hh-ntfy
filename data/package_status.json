@@ -3,7 +3,7 @@
     "daily": 3,
     "weekly": 17,
     "monthly": 43,
-    "yearly": 775,
+    "yearly": 777,
     "total": null,
     "version": "0.2.3"
   },
@@ -22,13 +22,13 @@
     "monthly": null,
     "yearly": null,
     "total": 593,
-    "total_downloads": 771,
+    "total_downloads": 772,
     "version": "1.1.2"
   },
   "pypi:peg-this": {
     "daily": 0,
-    "weekly": 0,
-    "monthly": 0,
+    "weekly": 7,
+    "monthly": 90,
     "yearly": null,
     "total": 10000,
     "version": "5.2.1"
@@ -45,7 +45,7 @@
     "daily": 1,
     "weekly": 23,
     "monthly": 82,
-    "yearly": 431,
+    "yearly": 426,
     "total": null,
     "version": "1.5.2"
   }
