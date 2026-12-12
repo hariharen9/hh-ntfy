@@ -1,9 +1,9 @@
 {
   "npm:kessler-cli": {
-    "daily": 9,
-    "weekly": 16,
-    "monthly": 47,
-    "yearly": 789,
+    "daily": 8,
+    "weekly": 24,
+    "monthly": 55,
+    "yearly": 797,
     "total": null,
     "version": "0.2.3"
   },
@@ -17,7 +17,7 @@
     "version": "1.1.0"
   },
   "vscode:Hariharen.localseek": {
-    "daily": 1,
+    "daily": 0,
     "weekly": null,
     "monthly": null,
     "yearly": null,
@@ -38,14 +38,14 @@
     "weekly": 69,
     "monthly": 98,
     "yearly": null,
-    "total": 18000,
+    "total": 19000,
     "version": "0.5.0"
   },
   "npm:lamacli": {
-    "daily": 13,
+    "daily": 1,
     "weekly": 18,
-    "monthly": 87,
-    "yearly": 440,
+    "monthly": 78,
+    "yearly": 441,
     "total": null,
     "version": "1.5.2"
   }
