@@ -17,26 +17,26 @@
     "version": "1.1.0"
   },
   "vscode:Hariharen.localseek": {
-    "daily": 0,
+    "daily": 1,
     "weekly": null,
     "monthly": null,
     "yearly": null,
-    "total": 593,
+    "total": 594,
     "total_downloads": 774,
     "version": "1.1.2"
   },
   "pypi:peg-this": {
     "daily": 2,
-    "weekly": 7,
-    "monthly": 86,
+    "weekly": 9,
+    "monthly": 81,
     "yearly": null,
     "total": 10000,
     "version": "5.2.1"
   },
   "pypi:enhance-this": {
-    "daily": 0,
-    "weekly": 47,
-    "monthly": 77,
+    "daily": 22,
+    "weekly": 69,
+    "monthly": 98,
     "yearly": null,
     "total": 18000,
     "version": "0.5.0"
@@ -45,7 +45,7 @@
     "daily": 13,
     "weekly": 18,
     "monthly": 87,
-    "yearly": 441,
+    "yearly": 440,
     "total": null,
     "version": "1.5.2"
   }
