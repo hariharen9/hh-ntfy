@@ -1,9 +1,9 @@
 {
   "npm:kessler-cli": {
-    "daily": 5,
-    "weekly": 32,
-    "monthly": 62,
-    "yearly": 807,
+    "daily": 20,
+    "weekly": 49,
+    "monthly": 82,
+    "yearly": 827,
     "total": null,
     "version": "0.2.3"
   },
@@ -22,7 +22,7 @@
     "monthly": null,
     "yearly": null,
     "total": 595,
-    "total_downloads": 778,
+    "total_downloads": 780,
     "version": "1.1.2"
   },
   "pypi:peg-this": {
@@ -42,10 +42,10 @@
     "version": "0.5.0"
   },
   "npm:lamacli": {
-    "daily": 24,
-    "weekly": 51,
+    "daily": 2,
+    "weekly": 52,
     "monthly": 100,
-    "yearly": 474,
+    "yearly": 476,
     "total": null,
     "version": "1.5.2"
   }
