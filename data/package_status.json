@@ -26,17 +26,17 @@
     "version": "1.1.2"
   },
   "pypi:peg-this": {
-    "daily": 1,
-    "weekly": 6,
-    "monthly": 74,
+    "daily": 26,
+    "weekly": 32,
+    "monthly": 98,
     "yearly": null,
     "total": 10000,
     "version": "5.2.1"
   },
   "pypi:enhance-this": {
-    "daily": 0,
-    "weekly": 67,
-    "monthly": 90,
+    "daily": 65,
+    "weekly": 132,
+    "monthly": 154,
     "yearly": null,
     "total": 19000,
     "version": "0.5.0"
