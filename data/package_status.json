@@ -1,9 +1,9 @@
 {
   "npm:kessler-cli": {
-    "daily": 4,
-    "weekly": 10,
-    "monthly": 95,
-    "yearly": 853,
+    "daily": 3,
+    "weekly": 13,
+    "monthly": 98,
+    "yearly": 856,
     "total": null,
     "version": "0.2.3"
   },
@@ -42,10 +42,10 @@
     "version": "0.5.0"
   },
   "npm:lamacli": {
-    "daily": 1,
-    "weekly": 20,
-    "monthly": 180,
-    "yearly": 576,
+    "daily": 5,
+    "weekly": 24,
+    "monthly": 185,
+    "yearly": 581,
     "total": null,
     "version": "1.5.2"
   }
