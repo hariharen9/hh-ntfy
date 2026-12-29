@@ -22,20 +22,20 @@
     "monthly": null,
     "yearly": null,
     "total": 595,
-    "total_downloads": 796,
+    "total_downloads": 798,
     "version": "1.1.2"
   },
   "pypi:peg-this": {
-    "daily": 1,
-    "weekly": 18,
-    "monthly": 68,
+    "daily": 0,
+    "weekly": 0,
+    "monthly": 0,
     "yearly": null,
     "total": 10000,
     "version": "5.2.1"
   },
   "pypi:enhance-this": {
-    "daily": 2,
-    "weekly": 11,
+    "daily": 0,
+    "weekly": 7,
     "monthly": 214,
     "yearly": null,
     "total": 19000,
@@ -45,7 +45,7 @@
     "daily": 7,
     "weekly": 30,
     "monthly": 191,
-    "yearly": 588,
+    "yearly": 587,
     "total": null,
     "version": "1.5.2"
   }
